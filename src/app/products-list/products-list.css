@@ -1,0 +1,63 @@
+
+div h2{
+    animation: rise 1.3s ease forwards .55s;
+}
+
+.wheat-container, .dryFruits-container, .pulses-container{
+    height: 350px;
+    border: none;
+    border-radius: 2%;
+    margin: 2em;
+    padding: 1em;
+    padding-left: 3em;
+    background-color: rgb(226, 224, 213);
+}
+
+.dryFruits-container{
+  height: 450px;
+}
+div img{
+    transition: 1s;
+}
+div img:hover{
+    transform: scale(2);
+}
+.slider-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.scroll-row {
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none; /* hide scrollbar Firefox */
+}
+
+.scroll-row::-webkit-scrollbar {
+  display: none; /* hide scrollbar Chrome/Safari */
+}
+
+.scroll-btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 5;
+  flex-shrink: 0;
+}
+
+.scroll-btn.left {
+  margin-right: 8px;
+}
+
+.scroll-btn.right {
+  margin-left: 8px;
+}
+
+.card {
+  min-width: 200px;
+}

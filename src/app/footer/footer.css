@@ -1,0 +1,41 @@
+.footer{
+    background-image: url("/assets/footerBG.jpg");
+    background-size: cover;
+}
+.libertinus-math-regular {
+  font-family: "Libertinus Math", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+div ul h2{
+      font-family: "Libertinus Math", system-ui;
+}
+
+ul li a{
+    text-decoration: none;
+    color:white;
+}
+ul li{
+    font-size: larger;
+    transition: transform 0.15s ease;
+    list-style: none;
+}
+
+ul li:hover{
+    color: rgb(0, 110, 255);
+    transform: translateY(-3px);
+}
+
+@media (max-width:500px){
+    form{
+        width: 40%;
+        margin: 1px auto;
+    }
+    form button{
+        width: 30%;
+        font-size: 60%;
+    }
+}
+span{
+    font-family: "Libertinus Math";
+}

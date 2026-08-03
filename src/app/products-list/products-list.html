@@ -1,0 +1,69 @@
+<div class="wheat-container">
+    <h2><b>{{productsList[0].category}}</b></h2>
+
+    <div class="slider-wrapper">
+        <button class="scroll-btn left" (click)="scrollLeft(wheatRow)">&#10094;</button>
+
+        <div class="d-flex flex-nowrap gap-3 overflow-auto scroll-row" #wheatRow>
+            @for (product of productsList[0].wheat; track product.id) {
+            <div class="card py-2 px-4 flex-shrink-0">
+                <img class="mt-2" [src]="product.img" [alt]="product.item" width="150" />
+                <p>{{ product.brand }} <br> {{ product.item }}</p>
+                <p><b>{{product.price}}</b></p>
+                <button class="btn btn-sm btn-warning w-100" (click)="cartService.addToCart(product)">
+                    Add to Cart
+                </button>
+            </div>
+            }
+        </div>
+
+        <button class="scroll-btn right" (click)="scrollRight(wheatRow)">&#10095;</button>
+    </div>
+</div>
+
+
+<div class="dryFruits-container">
+    <h2><b>{{productsList[1].category}}</b></h2>
+    <div class="slider-wrapper">
+
+        <button class="scroll-btn left" (click)="scrollLeft(dryFruitsRow)">&#10094;</button>
+
+        <div class="d-flex flex-nowrap gap-3 overflow-auto scroll-row" #dryFruitsRow>
+            @for (product of productsList[1].dryFruits; track product.id){
+            <div class="card px-4  flex-shrink-0">
+                <img class="mt-3" [src]="product.img" [alt]="product.item" width="150" /><br>
+                <p>{{product.brand}} <br> {{product.item}}</p>
+                <p><b>{{product.price}}</b></p>
+                <button class="btn btn-sm btn-warning m-2 w-100" (click)="cartService.addToCart(product)">
+                    Add to Cart
+                </button>
+            </div>
+            }
+        </div>
+
+        <button class="scroll-btn right" (click)="scrollRight(dryFruitsRow)">&#10095;</button>
+    </div>
+</div>
+
+
+<div class="pulses-container">
+    <h2><b>{{productsList[2].category}}</b></h2>
+    <div class="slider-wrapper">
+        <button class="scroll-btn left" (click)="scrollLeft(pulsesRow)">&#10094;</button>
+
+        <div class="d-flex flex-nowrap gap-3 overflow-auto scroll-row" #pulsesRow>
+            @for (product of productsList[2].pulses; track product.id){
+            <div class="card px-5 flex-shrink-0">
+                <img class="mt-2 -mb-5" [src]="product.img" [alt]="product.item" width="90" /><br>
+                <p>{{product.brand}} <br> {{product.item}}</p>
+                <p><b>{{product.price}}</b></p>
+                <button class="btn  btn-sm btn-warning w-100" (click)="cartService.addToCart(product)">
+                    Add to Cart
+                </button>
+            </div>
+            }
+        </div>
+
+        <button class="scroll-btn right" (click)="scrollRight(pulsesRow)">&#10095;</button>
+    </div>
+</div>

@@ -1,0 +1,42 @@
+.carousel-item {
+  margin-left: 6vw;
+  margin-top: 3vh;
+  margin-bottom: 10vh;
+}
+div a{
+  font-size: 30px;
+  padding-left: 7%;
+  padding-right: 7%;
+  font-family: "Libertinus Math";
+}
+div h1 {
+  font-family: "Libertinus Math";
+  font-size: 80px;
+  font-weight: 700;
+  animation: rise 1.3s ease forwards .55s;
+
+  background: linear-gradient(90deg,
+      #5f471c,
+      #972525);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  display: inline-block;
+}
+
+#carouselExampleInterval {
+  background-image: url(/assets/offerBG2.jpg);
+  background-size: cover;
+  overflow: hidden;
+}
+
+/* #carouselExampleInterval::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url(/assets/offerBG2.jpg);
+  opacity: 0.2;
+  z-index: 0.5;
+} */

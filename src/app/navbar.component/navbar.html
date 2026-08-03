@@ -1,0 +1,37 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container-fluid">
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="/assets/sm-logo.svg" alt="Logo" class="rounded-circle me-2" style="width: 48px; height: 48px;" />
+      <span class="fw-bold fs-4 text-gray-700 ">GENERAL STORE</span>
+    </a>
+    <ul class="flex flex-row gap-5 mt-4 font-black">
+      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+      <li><a routerLink="/aboutUs" routerLinkActive="active">About us</a></li>
+
+      @if (!authState.isLoggedIn()) {
+      <li><a routerLink="/signup" class="signUp">Signup</a></li>
+      }
+      @if (authState.isLoggedIn()) {
+      <li>
+        <a routerLink="/cart" class="d-flex align-items-center gap-1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+          Cart
+          @if (cartService.getTotalCount() > 0) {
+          <span class="badge bg-danger rounded-pill">{{ cartService.getTotalCount() }}</span>
+          }
+        </a>
+      </li>
+      }
+    </ul>
+    <form class="d-flex" role="search">
+      <input class="form-control me-2" type="search" placeholder="Search" />
+      <button class="btn btn-outline-primary" type="submit">Search</button>
+    </form>
+  </div>
+</nav>

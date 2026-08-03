@@ -1,0 +1,90 @@
+<div class="auth-wrapper d-flex align-items-center justify-content-center">
+  <div class="auth-card p-4 p-md-5 shadow">
+
+    <div class="d-flex mb-4 tab-switch">
+      <button
+        class="tab-btn flex-fill"
+        [class.active]="mode === 'login'"
+        (click)="mode = 'login'"
+      >
+        Log In
+      </button>
+      <button
+        class="tab-btn flex-fill"
+        [class.active]="mode === 'signup'"
+        (click)="mode = 'signup'"
+      >
+        Sign Up
+      </button>
+    </div>
+
+    @if (mode === 'login') {
+      <h2 class="fw-bold text-center mb-1">Welcome Back</h2>
+      <p class="text-muted text-center mb-4">Log in to Sameer Malik General Store</p>
+
+      <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" name="loginEmail"
+                 [(ngModel)]="loginData.email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="mb-2">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" name="loginPassword"
+                 [(ngModel)]="loginData.password" required placeholder="Enter your password" />
+        </div>
+
+        <div class="text-end mb-4">
+          <a href="#" class="small text-decoration-none">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-warning w-100 fw-bold py-2" [disabled]="!loginForm.valid">
+          Log In
+        </button>
+      </form>
+    }
+
+    @if (mode === 'signup') {
+      <h2 class="fw-bold text-center mb-1">Create Account</h2>
+      <p class="text-muted text-center mb-4">Join Sameer Malik General Store</p>
+
+      <form (ngSubmit)="onSignup()" #signupForm="ngForm">
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" name="name"
+                 [(ngModel)]="signupData.name" required placeholder="Enter your name" />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" name="signupEmail"
+                 [(ngModel)]="signupData.email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" name="phone"
+                 [(ngModel)]="signupData.phone" required placeholder="10-digit mobile number" />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" name="signupPassword"
+                 [(ngModel)]="signupData.password" required minlength="6" placeholder="At least 6 characters" />
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label">Confirm Password</label>
+          <input type="password" class="form-control" name="confirmPassword"
+                 [(ngModel)]="signupData.confirmPassword" required placeholder="Re-enter password" />
+        </div>
+
+        <button type="submit" class="btn btn-warning w-100 fw-bold py-2" [disabled]="!signupForm.valid">
+          Sign Up
+        </button>
+      </form>
+    }
+
+  </div>
+</div>

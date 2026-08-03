@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a73e8"/>
+      <stop offset="100%" stop-color="#0b47a1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circle background -->
+  <circle cx="100" cy="100" r="95" fill="url(#bg)"/>
+
+  <!-- M shape (ribbon stroke) -->
+  <path d="M 55,135
+           L 55,65
+           L 75,95
+           L 100,65
+           L 100,95"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Normal S, touching directly under the short right edge of the M -->
+  <text x="101" y="132"
+        font-family="'Segoe UI', Arial, sans-serif"
+        font-size="48"
+        font-weight="700"
+        fill="#FFFFFF"
+        text-anchor="middle">S</text>
+</svg>

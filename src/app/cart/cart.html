@@ -1,0 +1,39 @@
+<div class="container my-5">
+    <h2 class="fw-bold mb-4">Your Cart</h2>
+
+    @if (cartService.cartItems().length === 0) {
+    <p class="text-muted">Your cart is empty.</p>
+    <a routerLink="/home" class="btn btn-warning">Continue Shopping</a>
+    } @else {
+    <div class="table-responsive">
+        <table class="table align-middle">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (item of cartService.cartItems(); track item.id) {
+                <tr>
+                    <td><img [src]="item.img" width="60" [alt]="item.item" /></td>
+                    <td>{{ item.brand }} - {{ item.item }}</td>
+                    <td>{{ item.price }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>{{ getSubtotal(item) }}$</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-danger"
+                            (click)="cartService.removeFromCart(item.id)">Remove</button>
+                    </td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <h4 class="text-end fw-bold">Total: {{ cartService.getTotalPrice() }}$</h4>
+    }
+</div>
