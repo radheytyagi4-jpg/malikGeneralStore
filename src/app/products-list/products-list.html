@@ -7,7 +7,8 @@
         <div class="d-flex flex-nowrap gap-3 overflow-auto scroll-row" #wheatRow>
             @for (product of productsList[0].wheat; track product.id) {
             <div class="card py-2 px-4 flex-shrink-0">
-                <img class="mt-2" [src]="product.img" [alt]="product.item" width="150" />
+                <img class="mt-2 img-fluid" [src]="product.img" [alt]="product.item"
+                    style="max-width: 150px; width: 100%;" />
                 <p>{{ product.brand }} <br> {{ product.item }}</p>
                 <p><b>{{product.price}}</b></p>
                 <button class="btn btn-sm btn-warning w-100" (click)="cartService.addToCart(product)">

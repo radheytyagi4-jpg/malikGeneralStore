@@ -9,6 +9,6 @@ import { CartService } from '../cart.service';
   templateUrl: './footer.html',
   styleUrl: './footer.css',
 })
-export class Navbar {
+export class Footer {
   constructor(public authState: AuthState, public cartService: CartService) {}
 }

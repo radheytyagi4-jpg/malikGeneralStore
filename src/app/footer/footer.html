@@ -1,24 +1,39 @@
-<footer class="footer h-80 shadow-sm flex">
-  <div class="mt-15 ml-20">
-    <p class="text-white shadow-2xl"><b><em>ADDRESS:- <br> home.no- 1144, st.no-16 <br> mandoli extn, delhi <br>delhi-110093</em></b></p>
-  </div>
-  <div class="container-fluid p-5">
-    <ul class="flex flex-col gap-2 font-black text-white">
-      <h2>LINKS</h2>
-      <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
-      <li><a routerLink="/aboutUs" routerLinkActive="active">About us</a></li>
-      <li><a routerLink="/signUp">Signup</a></li>
-      <li class="hidden"><a href="#">Orders</a></li>
-      <li><a routerLink="/contact">Contact</a></li>
-    </ul>
-  </div>
-  <h3 class="text-white shadow-2xl h-[50px] relative top-18 right-110"><b>LETS CONNECT ON :-</b></h3>
-  <div>
-  <ul class="flex flex-col relative right-120 top-3 gap-2">
-    <li><a href="www.twitter.com"><img class="rounded-[50%] w-[70px]" src="/assets/twitterLogo.jfif"/></a></li>
-    <li><a href="www.linkedin.com"><img class="v rounded-[50%] w-[110px]" src="/assets/linkedinLogo.webp"/></a></li>
-    <li><a href="www.instagram.com"><img class="rounded-[50%] w-[70px]" src="/assets/InstaLogo.jfif"/></a></li>
-    <li><a href="www.facebook.com"><img class="w-[110px]" src="/assets/fbLogo.webp"/></a></li>
-  </ul>
+<footer class="text-white py-5" style="background-image: url('/assets/footerBG.jpg'); background-size: cover; background-position: center;">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Address -->
+      <div class="col-12 col-md-4">
+        <h5 class="fst-italic fw-bold mb-3">ADDRESS:-</h5>
+        <p class="fst-italic">
+          home.no-1144, st.no-16<br>
+          mandoli extn, delhi<br>
+          delhi-110093
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-6 col-md-4">
+        <h5 class="fw-bold mb-3">LINKS</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a routerLink="/home" class="text-white text-decoration-none fw-bold">Home</a></li>
+          <li class="mb-2"><a routerLink="/aboutUs" class="text-white text-decoration-none fw-bold">About us</a></li>
+          <li class="mb-2"><a routerLink="/signup" class="text-white text-decoration-none fw-bold">Signup</a></li>
+          <li class="mb-2"><a href="#" class="text-white text-decoration-none fw-bold">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Connect -->
+      <div class="col-6 col-md-4">
+        <h5 class="fw-bold mb-3">LET'S CONNECT ON:-</h5>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#"><img src="/assets/twitter.png" alt="Twitter" width="40" class="rounded-circle" /></a>
+          <a href="#"><img src="/assets/linkedinLogo.webp" alt="LinkedIn" width="40" class="rounded-circle" /></a>
+          <a href="#"><img src="/assets/InstaLogo.jfif" alt="Instagram" width="40" class="rounded-circle" /></a>
+          <a href="#"><img src="/assets/fbLogo.webp" alt="Facebook" width="40" class="rounded-circle" /></a>
+        </div>
+      </div>
+
+    </div>
   </div>
 </footer>

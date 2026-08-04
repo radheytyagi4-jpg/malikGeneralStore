@@ -61,3 +61,8 @@ div img:hover{
 .card {
   min-width: 200px;
 }
+@media (max-width: 480px) {
+  .card {
+    min-width: 140px;
+  }
+}
